@@ -1,3 +1,3 @@
 ## Table of content
 
-* [FAQ](/faq)
+* [FAQ](wiki/faq)
